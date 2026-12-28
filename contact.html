@@ -20,8 +20,9 @@
     main { padding: 2rem 0 3rem; }
     h1 { font: 700 clamp(1.8rem, 5vw, 2.7rem)/1.2 Georgia, serif; text-align: center; color: #f1a85d; margin: 0 0 1.6rem; }
     .author-portrait { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 0 auto 1.5rem; }
-    .covers { display: grid; grid-template-columns: repeat(2, minmax(0, 170px)); justify-content: center; gap: clamp(.85rem, 4vw, 2rem); margin: 0 auto 2rem; }
+    .covers { display: grid; grid-template-columns: repeat(2, minmax(0, 200px)); justify-content: center; gap: clamp(.85rem, 4vw, 2rem); margin: 0 auto 2rem; }
     .covers figure { margin: 0; text-align: center; }
+    .covers a { display: block; }
     .covers img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
     .bio-intro { color: #f1a85d; margin: 0 0 1.75rem; }
     .form-invitation { margin-top: 2rem; font-style: italic; }
@@ -50,10 +51,10 @@
     <p class="bio-intro"><strong>Alain Bertrand</strong>, né à Brest en 1960, est architecte et urbaniste de formation. Passionné par l’histoire de la Bretagne et la civilisation celtique, il vit dans le Finistère et se consacre aujourd’hui à l’écriture.</p>
     <div class="covers">
       <figure>
-        <img src="images/accueil/couverture.jpg" alt="Couverture du Testament d’Azénor">
+        <a href="https://azenor.org/achat.html" aria-label="Acheter Le Testament d’Azénor"><img src="images/accueil/couverture.jpg" alt="Couverture du Testament d’Azénor"></a>
       </figure>
       <figure>
-        <img src="images/accueil/couverture-roman.jpg" alt="Couverture de Là où le vent nous pousse">
+        <a href="https://alain7544.github.io/yuna/achat.html" aria-label="Acheter Là où le vent nous pousse"><img src="https://azenor.org/images/accueil/couverture-roman.jpg" alt="Couverture de Là où le vent nous pousse"></a>
       </figure>
     </div>
     <section class="author-bio" aria-label="L’auteur et ses romans">
